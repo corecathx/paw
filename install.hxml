@@ -1,0 +1,6 @@
+-cp src
+-m Main
+--cpp bin/cpp
+
+--cmd cp bin/cpp/Main ~/.local/bin/paw
+--cmd chmod +x ~/.local/bin/paw
